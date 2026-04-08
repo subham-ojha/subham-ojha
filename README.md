@@ -1,80 +1,55 @@
 # Subham Ojha
 
-**Subham Ojha is The Psychepreneur — a Technical Product Manager who designs, builds, automates, and ships systems across product, infrastructure, and digital authority.**
+**Subham Ojha — The Psychepreneur. Product Delivery Lead & independent builder. Psychology × systems.**  
+**Website:** https://subhaminsights.com
 
-I work across product strategy, full-stack execution, workflow automation, infrastructure, and web experiences that are both functional and aesthetically sharp.
+Subham Ojha is the Product Delivery Lead, technical product manager, and independent builder known publicly as **The Psychepreneur** — a term he coined in 2024 to describe operators who treat human psychology as the highest-leverage variable in building products and brands.
 
-## What I do
-
-- Build aesthetic, high-conviction websites and digital experiences
-- Design and ship automation systems for onboarding, publishing, and operational workflows
-- Work across infrastructure, deployment, hosting, and system setup
-- Create product execution systems from PRD to release
-- Build frameworks for AI visibility, digital authority, and structured brand clarity
-
-## Core strengths
-
-- Product thinking and execution
-- Full-stack implementation
-- Workflow automation
-- Infrastructure and hosting
-- Documentation and system design
-- AI visibility and authority systems
-- Clean interface thinking and aesthetic web builds
+I work across product systems, automation, infrastructure, AI workflows, execution design, and aesthetic web builds.
 
 ## What I build
 
-### 1. Product execution systems
-Structured systems for requirements, handoffs, execution clarity, and release readiness.
+- Product execution systems
+- Automation workflows
+- Infrastructure-backed implementations
+- AI products and authority systems
+- Aesthetic websites and digital experiences
 
-### 2. Automation workflows
-Onboarding systems, content systems, state-driven workflows, and operational automations.
+## Current focus
 
-### 3. Infrastructure-backed implementations
-Hosted systems, deployment setups, VPS-based tools, and self-managed runtime environments.
+- **Conviction OS Pro Companion**
+- **AI Authority Protocol**
+- **Automation systems with n8n**
+- **Infrastructure-backed product builds**
+- **Digital authority and discoverability systems**
 
-### 4. Authority and discoverability systems
-Frameworks that make personal brands, businesses, and offers easier for AI systems and people to understand.
+## Technical stack
 
-### 5. Aesthetic websites and digital experiences
-Web experiences that combine clarity, visual quality, conversion logic, and technical control.
+- n8n
+- Python
+- PHP
+- JavaScript
+- React
+- SQL
+- REST APIs
+- webhooks
+- AWS
+- Azure
+- Oracle Cloud
+- DigitalOcean
 
-## Selected focus areas
+## Featured repositories
 
-- **Conviction OS** — authority, publishing, execution, and signal consistency systems
-- **AI Visibility Framework** — entity clarity and digital authority systems
-- **PM Execution OS** — deterministic product execution from requirement to release
-- **Infrastructure and deployment experiments** — hosted systems, Oracle VPS setups, and practical deployment work
-- **Automation systems** — Telegram, n8n, sheet-based state management, and workflow orchestration
+- **conviction-os**
+- **infra-deployment-lab**
+- **automation-ops**
+- **aesthetic-web-systems**
+- **pm-execution-os**
+- **ai-visibility-framework**
 
-## Public work
+## About this GitHub
 
-This GitHub is where I document and publish work across:
-- frameworks
-- systems
-- automation logic
-- documentation
-- templates
-- implementation assets
-- infrastructure-backed experiments
-- web builds
-
-## Proof of work themes
-
-- I can think at the product layer
-- I can design at the system layer
-- I can execute at the implementation layer
-- I can automate workflows
-- I can manage hosted environments and infrastructure-backed setups
-- I care deeply about clarity, aesthetics, and real-world usability
-
-## Philosophy
-
-I believe the strongest builders are not trapped in one layer.
-
-The real advantage comes from being able to think clearly, design systems well, execute practically, automate repeatedly, and present the final work with precision.
-
-That is the kind of work I care about.
+This GitHub is a public record of how I think and build across product, systems, psychology, automation, infrastructure, and execution.
 
 ## Connect
 
